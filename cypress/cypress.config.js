@@ -5,5 +5,14 @@ module.exports = defineConfig({
     setupNodeEvents(on, config) {
       // implement node event listeners here
     },
+
+    excludeSpecPattern: [
+      "**/1-getting-started/*",
+      "**/2-advanced-examples/*"
+
+    ],
+    "viewportHeight": 720,
+    "viewportWidth": 1280
+
   },
 });
